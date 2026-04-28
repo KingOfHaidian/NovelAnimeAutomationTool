@@ -1,0 +1,2 @@
+# NovelAnimeAutomationTool
+小说生成动漫自动化工具
